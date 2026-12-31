@@ -1,0 +1,28 @@
+{
+  "motor_sciml": {
+    "sindy_r2": 0.99228,
+    "sindy_equations": [
+      "d(omega)/dt = -2.416*omega +43.219*i -9.972*tanh(4*omega)",
+      "d(i)/dt = -10.527*omega -30.000*i +16.264*u"
+    ],
+    "sindy_val_omega_rmse": 0.0951,
+    "pinn_val_omega_rmse": 0.4678,
+    "pinn_final_loss": 0.001254
+  },
+  "pendulum_control": {
+    "lqr": {
+      "itae": 0.2888284821589491,
+      "iae": 0.20353771474137414,
+      "control_energy": 19.842126435603905,
+      "peak_angle_deg": 16.0,
+      "settling_time_s": 4.14
+    },
+    "mpc": {
+      "itae": 0.3135068620717738,
+      "iae": 0.21331302817988754,
+      "control_energy": 19.150993628859958,
+      "peak_angle_deg": 16.0,
+      "settling_time_s": 4.2
+    }
+  }
+}
